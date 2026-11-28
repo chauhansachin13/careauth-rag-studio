@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "labels": [
+    "MEDICAL_NECESSITY_MET",
+    "STEP_THERAPY_REQUIRED",
+    "DIAGNOSTIC_MISSING",
+    "EXPERIMENTAL_EXCLUDED",
+    "PRIOR_AUTH_EXPIRED",
+    "OUT_OF_NETWORK_EXCEPTION"
+  ],
+  "leakage_check": {
+    "train_count": 1140,
+    "val_count": 240,
+    "test_count": 300,
+    "total_count": 1680,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "class_distribution": {
+    "train": {
+      "OUT_OF_NETWORK_EXCEPTION": 190,
+      "STEP_THERAPY_REQUIRED": 190,
+      "DIAGNOSTIC_MISSING": 190,
+      "MEDICAL_NECESSITY_MET": 190,
+      "PRIOR_AUTH_EXPIRED": 190,
+      "EXPERIMENTAL_EXCLUDED": 190
+    },
+    "val": {
+      "STEP_THERAPY_REQUIRED": 40,
+      "OUT_OF_NETWORK_EXCEPTION": 40,
+      "DIAGNOSTIC_MISSING": 40,
+      "MEDICAL_NECESSITY_MET": 40,
+      "EXPERIMENTAL_EXCLUDED": 40,
+      "PRIOR_AUTH_EXPIRED": 40
+    },
+    "test": {
+      "DIAGNOSTIC_MISSING": 50,
+      "EXPERIMENTAL_EXCLUDED": 50,
+      "PRIOR_AUTH_EXPIRED": 50,
+      "STEP_THERAPY_REQUIRED": 50,
+      "OUT_OF_NETWORK_EXCEPTION": 50,
+      "MEDICAL_NECESSITY_MET": 50
+    }
+  }
+}

@@ -1,0 +1,19 @@
+[project]
+name = "careauth-rag-studio"
+version = "1.0.0"
+description = "Clinical Prior-Authorization & Insurance Policy Intelligence: PEFT LoRA, Hybrid FAISS/BM25 RAG, Prompt Lab & RAGAS-Style Evaluation Harness"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["backend", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend", "."]
+addopts = "-v --tb=short"

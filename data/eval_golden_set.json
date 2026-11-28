@@ -1,0 +1,218 @@
+[
+  {
+    "id": "Q01",
+    "policy_id": "POL-CARD-101",
+    "cpt_codes": ["75574"],
+    "difficulty": "direct",
+    "query": "When is Coronary CT Angiography CPT 75574 medically necessary for stable chest pain, and what is the pretest probability threshold?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Conservative Prerequisites"],
+    "required_facts": ["intermediate pretest probability", "15%", "85%", "75574", "equivocal"]
+  },
+  {
+    "id": "Q02",
+    "policy_id": "POL-CARD-101",
+    "cpt_codes": ["75561"],
+    "difficulty": "clinical_case",
+    "query": "A cardiology patient needs elective Cardiac MRI CPT 75561 for suspected myocarditis. What baseline imaging and renal labs must be attached?",
+    "expected_sections": ["3. Step-Therapy & Conservative Prerequisites", "4. Required Diagnostic Documentation"],
+    "required_facts": ["transthoracic echocardiogram", "12-lead ECG", "eGFR", "30"]
+  },
+  {
+    "id": "Q03",
+    "policy_id": "POL-CARD-101",
+    "cpt_codes": ["75571", "75574"],
+    "difficulty": "cross_section",
+    "query": "Can standalone coronary calcium scoring CPT 75571 replace CCTA 75574 for acute symptomatic chest pain, or is screening asymptomatic patients covered?",
+    "expected_sections": ["5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["asymptomatic", "excluded", "cannot substitute", "75571"]
+  },
+  {
+    "id": "Q04",
+    "policy_id": "POL-ONC-204",
+    "cpt_codes": ["J9271"],
+    "difficulty": "direct",
+    "query": "What PD-L1 TPS score and molecular biomarker prerequisites are required before first-line pembrolizumab J9271 monotherapy in NSCLC?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Conservative Prerequisites"],
+    "required_facts": ["PD-L1", "TPS", "1%", "EGFR", "ALK"]
+  },
+  {
+    "id": "Q05",
+    "policy_id": "POL-ONC-204",
+    "cpt_codes": ["J9355"],
+    "difficulty": "clinical_case",
+    "query": "For HER2-directed trastuzumab J9355, what IHC or FISH score confirms HER2 amplification and what biosimilar step-therapy applies?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Conservative Prerequisites"],
+    "required_facts": ["IHC 3+", "FISH", "2.0", "biosimilar"]
+  },
+  {
+    "id": "Q06",
+    "policy_id": "POL-ONC-204",
+    "cpt_codes": ["81455", "J9228"],
+    "difficulty": "cross_section",
+    "query": "When is repeat 500-gene solid tumor NGS CPT 81455 excluded, and how long is an oncology biologic authorization valid?",
+    "expected_sections": ["5. Explicit Exclusions & Experimental Clauses", "6. Authorization Validity, Appeals & Peer-to-Peer Exceptions"],
+    "required_facts": ["6 months", "progression", "180", "ECOG"]
+  },
+  {
+    "id": "Q07",
+    "policy_id": "POL-ENDO-302",
+    "cpt_codes": ["E2103", "A4239"],
+    "difficulty": "direct",
+    "query": "Does a non-insulin Type 2 diabetes patient qualify for therapeutic CGM E2103 if they experience recurrent blood glucose below 54 mg/dL?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Conservative Prerequisites"],
+    "required_facts": ["54 mg/dL", "Level 2", "Level 3", "30-day"]
+  },
+  {
+    "id": "Q08",
+    "policy_id": "POL-ENDO-302",
+    "cpt_codes": ["E2103", "A4239"],
+    "difficulty": "clinical_case",
+    "query": "What documentation is required for 12-month CGM A4239 renewal, and when is early receiver replacement within warranty excluded?",
+    "expected_sections": ["2. Medical Necessity Criteria", "5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["70%", "6 months", "3-year", "warranty"]
+  },
+  {
+    "id": "Q09",
+    "policy_id": "POL-ENDO-302",
+    "cpt_codes": ["E2103"],
+    "difficulty": "cross_section",
+    "query": "Is therapeutic CGM covered for diet-controlled prediabetes or athletic metabolic wellness tracking without insulin or hypoglycemia?",
+    "expected_sections": ["5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["excluded", "diet", "wellness", "prediabetes"]
+  },
+  {
+    "id": "Q10",
+    "policy_id": "POL-ORTHO-405",
+    "cpt_codes": ["72148"],
+    "difficulty": "direct",
+    "query": "How many weeks of conservative physical therapy and pharmacotherapy are required before elective lumbar MRI CPT 72148?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Conservative Prerequisites"],
+    "required_facts": ["6 weeks", "physical therapy", "NSAIDs", "radiculopathy"]
+  },
+  {
+    "id": "Q11",
+    "policy_id": "POL-ORTHO-405",
+    "cpt_codes": ["72148", "72158"],
+    "difficulty": "red_flag_exception",
+    "query": "Which red-flag clinical symptoms bypass the 6-week conservative therapy prerequisite for immediate lumbar spine MRI?",
+    "expected_sections": ["2. Medical Necessity Criteria", "6. Authorization Validity, Appeals & Peer-to-Peer Exceptions"],
+    "required_facts": ["cauda equina", "saddle anesthesia", "motor deficit", "epidural abscess"]
+  },
+  {
+    "id": "Q12",
+    "policy_id": "POL-ORTHO-405",
+    "cpt_codes": ["72149", "72158"],
+    "difficulty": "cross_section",
+    "query": "When is gadolinium contrast CPT 72149 or 72158 justified on lumbar MRI, and is upright positional MRI covered?",
+    "expected_sections": ["2. Medical Necessity Criteria", "5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["prior lumbar spine surgery", "infection", "experimental", "positional"]
+  },
+  {
+    "id": "Q13",
+    "policy_id": "POL-OON-501",
+    "cpt_codes": ["99285", "99291"],
+    "difficulty": "red_flag_exception",
+    "query": "Can an insurer require prior authorization for out-of-network emergency stabilization under the No Surprises Act and prudent layperson rule?",
+    "expected_sections": ["2. Medical Necessity & Statutory Coverage Criteria"],
+    "required_facts": ["NEVER", "prior authorization", "prudent layperson", "in-network cost-sharing"]
+  },
+  {
+    "id": "Q14",
+    "policy_id": "POL-OON-501",
+    "cpt_codes": ["99284", "99285"],
+    "difficulty": "clinical_case",
+    "query": "What three conditions must be met before a stabilized out-of-network emergency patient can be balance billed for post-stabilization care?",
+    "expected_sections": ["3. Post-Stabilization & Transfer Prerequisites"],
+    "required_facts": ["stable enough to travel", "Notice and Consent", "72 hours", "duress"]
+  },
+  {
+    "id": "Q15",
+    "policy_id": "POL-OON-501",
+    "cpt_codes": ["99285"],
+    "difficulty": "cross_section",
+    "query": "What geographic mileage and appointment wait-time thresholds qualify a non-emergent patient for an out-of-network gap exception?",
+    "expected_sections": ["2. Medical Necessity & Statutory Coverage Criteria", "4. Required Documentation for OON Exceptions & NSA Claims"],
+    "required_facts": ["30 miles", "60 miles", "14 days", "30 days"]
+  },
+  {
+    "id": "Q16",
+    "policy_id": "POL-REHAB-603",
+    "cpt_codes": ["97110", "97112", "97116"],
+    "difficulty": "direct",
+    "query": "What validated functional outcome scales and reassessment cadence are required for specialty physical and neuro-rehabilitation under POL-REHAB-603?",
+    "expected_sections": ["3. Step-Therapy & Visit Progression Prerequisites", "4. Required Diagnostic Documentation"],
+    "required_facts": ["30-day", "Oswestry", "Berg Balance", "FIM"]
+  },
+  {
+    "id": "Q17",
+    "policy_id": "POL-REHAB-603",
+    "cpt_codes": ["97110", "97112"],
+    "difficulty": "clinical_case",
+    "query": "Is skilled rehabilitation covered to prevent decline in progressive Parkinson disease or ALS, and what passive modalities are excluded?",
+    "expected_sections": ["2. Medical Necessity Criteria", "5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["Jimmo", "maintenance", "passive", "duplicate"]
+  },
+  {
+    "id": "Q18",
+    "policy_id": "POL-REHAB-603",
+    "cpt_codes": ["97161", "97530"],
+    "difficulty": "cross_section",
+    "query": "How many initial PT visits are exempt from prior auth and when does a plateau rule transition the patient to home exercise?",
+    "expected_sections": ["3. Step-Therapy & Visit Progression Prerequisites"],
+    "required_facts": ["6 initial visits", "plateau", "two consecutive", "home exercise"]
+  },
+  {
+    "id": "Q19",
+    "policy_id": "POL-GEN-702",
+    "cpt_codes": ["81162", "81432"],
+    "difficulty": "direct",
+    "query": "What NCCN age thresholds and tumor types meet medical necessity for germline BRCA1/2 genetic testing CPT 81162?",
+    "expected_sections": ["2. Medical Necessity Criteria"],
+    "required_facts": ["50", "triple-negative", "60", "ovarian", "pancreatic"]
+  },
+  {
+    "id": "Q20",
+    "policy_id": "POL-GEN-702",
+    "cpt_codes": ["81292", "81435"],
+    "difficulty": "clinical_case",
+    "query": "What pre-test genetic counseling and tumor MMR/MSI prerequisites apply before germline Lynch syndrome panel testing CPT 81435?",
+    "expected_sections": ["2. Medical Necessity Criteria", "3. Step-Therapy & Pre-Test Counseling Prerequisites", "4. Required Diagnostic Documentation"],
+    "required_facts": ["genetic counseling", "MSI-H", "dMMR", "Amsterdam II", "pedigree"]
+  },
+  {
+    "id": "Q21",
+    "policy_id": "POL-GEN-702",
+    "cpt_codes": ["81162", "81432"],
+    "difficulty": "cross_section",
+    "query": "Are direct-to-consumer ancestry kits, polygenic risk scores, or repeat germline BRCA sequencing covered under POL-GEN-702?",
+    "expected_sections": ["5. Explicit Exclusions & Experimental Clauses"],
+    "required_facts": ["Direct-to-Consumer", "excluded", "repeat", "polygenic"]
+  },
+  {
+    "id": "Q22",
+    "policy_id": "POL-BH-804",
+    "cpt_codes": ["0900", "90839"],
+    "difficulty": "red_flag_exception",
+    "query": "Does acute inpatient psychiatric admission for active suicidal ideation or severe alcohol withdrawal CIWA-Ar >= 15 require pre-service prior auth?",
+    "expected_sections": ["2. Medical Necessity Criteria (LOCUS / ASAM / MCG)", "3. Step-Therapy & Level-of-Care Placement Prerequisites"],
+    "required_facts": ["MUST NOT require pre-service", "48 hours", "CIWA-Ar", "MHPAEA"]
+  },
+  {
+    "id": "Q23",
+    "policy_id": "POL-BH-804",
+    "cpt_codes": ["0900", "H0018"],
+    "difficulty": "clinical_case",
+    "query": "What assessment tools (C-SSRS, LOCUS/ASAM) and concurrent review intervals are required for acute inpatient behavioral health stays?",
+    "expected_sections": ["4. Required Diagnostic & Concurrent Review Documentation", "6. Authorization Validity, Concurrent Reviews & Parity Appeals"],
+    "required_facts": ["C-SSRS", "LOCUS", "3–5 days", "3 to 7"]
+  },
+  {
+    "id": "Q24",
+    "policy_id": "POL-BH-804",
+    "cpt_codes": ["H0018", "0900"],
+    "difficulty": "cross_section",
+    "query": "Are custodial housing delays or wilderness boarding programs covered under POL-BH-804, and what is the parity appeal window?",
+    "expected_sections": ["5. Explicit Exclusions & Non-Covered Custodial Clauses", "6. Authorization Validity, Concurrent Reviews & Parity Appeals"],
+    "required_facts": ["custodial", "wilderness", "excluded", "180 calendar days"]
+  }
+]
