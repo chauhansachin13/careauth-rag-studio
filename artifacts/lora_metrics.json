@@ -1,0 +1,182 @@
+{
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "mps",
+  "lora_config": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "query",
+      "value"
+    ]
+  },
+  "total_parameters": 22791564,
+  "trainable_parameters": 76038,
+  "trainable_pct": 0.3336,
+  "dataset_splits": {
+    "train_count": 1140,
+    "val_count": 240,
+    "test_count": 300,
+    "total_count": 1680,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "epochs": 8,
+  "training_seconds": 77.4,
+  "zero_shot_holdout": {
+    "accuracy": 0.1767,
+    "macro_f1": 0.1144
+  },
+  "fine_tuned_holdout": {
+    "accuracy": 0.9867,
+    "macro_f1": 0.9867
+  },
+  "accuracy_gain": 0.81,
+  "per_class_metrics": {
+    "MEDICAL_NECESSITY_MET": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "STEP_THERAPY_REQUIRED": {
+      "precision": 0.9434,
+      "recall": 1.0,
+      "f1": 0.9709,
+      "support": 50
+    },
+    "DIAGNOSTIC_MISSING": {
+      "precision": 0.9804,
+      "recall": 1.0,
+      "f1": 0.9901,
+      "support": 50
+    },
+    "EXPERIMENTAL_EXCLUDED": {
+      "precision": 1.0,
+      "recall": 0.94,
+      "f1": 0.9691,
+      "support": 50
+    },
+    "PRIOR_AUTH_EXPIRED": {
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.9899,
+      "support": 50
+    },
+    "OUT_OF_NETWORK_EXCEPTION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    }
+  },
+  "confusion_matrix": [
+    [
+      50,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      50,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      50,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      47,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      49,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      50
+    ]
+  ],
+  "labels": [
+    "MEDICAL_NECESSITY_MET",
+    "STEP_THERAPY_REQUIRED",
+    "DIAGNOSTIC_MISSING",
+    "EXPERIMENTAL_EXCLUDED",
+    "PRIOR_AUTH_EXPIRED",
+    "OUT_OF_NETWORK_EXCEPTION"
+  ],
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.7088,
+      "val_accuracy": 0.7292,
+      "val_macro_f1": 0.6712
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8779,
+      "val_accuracy": 0.9625,
+      "val_macro_f1": 0.962
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2012,
+      "val_accuracy": 0.9583,
+      "val_macro_f1": 0.957
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0477,
+      "val_accuracy": 0.9708,
+      "val_macro_f1": 0.9706
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0238,
+      "val_accuracy": 0.9208,
+      "val_macro_f1": 0.918
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0155,
+      "val_accuracy": 0.9167,
+      "val_macro_f1": 0.9138
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0111,
+      "val_accuracy": 0.9167,
+      "val_macro_f1": 0.9138
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0087,
+      "val_accuracy": 0.9125,
+      "val_macro_f1": 0.9078
+    }
+  ]
+}
