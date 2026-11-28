@@ -1,0 +1,21 @@
+services:
+  careauth-api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8104:8104"
+    environment:
+      CAREAUTH_API_PORT: "8104"
+      CAREAUTH_LLM_PROVIDER: "offline"
+    volumes:
+      - ./artifacts:/app/artifacts
+
+  careauth-ui:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5184:80"
+    depends_on:
+      - careauth-api
